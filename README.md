@@ -49,6 +49,21 @@ python student_management_system.py
 * Build a web version using Flask
 
 
+## 📸 Screenshots
+
+### Main Menu
+
+![Main Menu](screenshots/menu.png)
+
+### Add Student
+
+![Add Student](screenshots/add_student.png)
+
+### View Students
+
+![View Students](screenshots/view_students.png)
+
+
 
 
 ## 👩‍💻 Author
